@@ -1,0 +1,6 @@
+node_modules/
+dist/
+verify-desktop.png
+verify-mobile.png
+verify-modal.png
+verify.mjs
