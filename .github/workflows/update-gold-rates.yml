@@ -1,0 +1,45 @@
+name: Update live gold rates
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: [main, develop]
+    concurrency:
+      group: update-gold-rates-${{ matrix.branch }}
+      cancel-in-progress: false
+    steps:
+      - name: Check out ${{ matrix.branch }}
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.branch }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch latest GoodReturns rates
+        run: node scripts/update-gold-rates.mjs
+
+      - name: Commit updated rates
+        run: |
+          if git diff --quiet -- public/live-gold-rates.json; then
+            echo "No rate changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/live-gold-rates.json
+          git commit -m "chore: update live gold rates"
+          git push origin HEAD:${{ matrix.branch }}

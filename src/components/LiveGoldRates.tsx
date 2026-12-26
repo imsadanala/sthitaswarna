@@ -28,7 +28,7 @@ const LiveGoldRates = ({ data, status, error, onRefresh }: LiveGoldRatesProps) =
             Today&apos;s Gold Price in India
           </h2>
           <p className="mt-1 text-sm text-slate-600 sm:text-base">
-            Real-time indicative rates sourced from {data?.source ?? 'GoodReturns'}.
+            Latest indicative rates sourced from {data?.source ?? 'GoodReturns'}.
           </p>
         </div>
         <button

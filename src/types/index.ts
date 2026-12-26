@@ -23,6 +23,7 @@ export interface GoldRatesData {
   cities: CityGoldRate[];
   source: string;
   sourceUrl: string;
+  sourceDate?: string;
   lastUpdated: string;
   fetchedAt: string;
   isFallback: boolean;

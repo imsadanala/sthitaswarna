@@ -14,7 +14,7 @@ const StatusBanner = ({ isFallback, lastUpdated, source }: StatusBannerProps) =>
           <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m0 3.75h.008v.008H12v-.008zM10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
         </svg>
         <p>
-          Showing <span className="font-semibold">indicative rates</span> because live data from {source} could not be loaded.
+          Showing <span className="font-semibold">indicative rates</span> because live data could not be loaded ({source}).
           Last updated: <span className="font-medium">{lastUpdated}</span>. Do not use for actual transactions.
         </p>
       </div>

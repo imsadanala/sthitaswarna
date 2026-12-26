@@ -108,7 +108,7 @@ const CityRatesTable = ({ cities, isLoading, onCitySelect }: CityRatesTableProps
           Gold Rates by City
         </h2>
         <p className="mt-1 text-sm text-slate-600 sm:text-base">
-          Compare today&apos;s 24K, 22K, and 18K gold prices across major Indian cities.
+          Compare indicative 24K, 22K, and 18K gold prices across major Indian cities. Local jeweller prices may vary.
         </p>
       </div>
 
