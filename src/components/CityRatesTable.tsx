@@ -105,7 +105,7 @@ const CityRatesTable = ({ cities, isLoading, onCitySelect }: CityRatesTableProps
     <section id="cities" className="scroll-mt-20" aria-labelledby="cities-heading">
       <div className="mb-6">
         <h2 id="cities-heading" className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-          Gold Rates by City
+          City Gold Prices
         </h2>
         <p className="mt-1 text-sm text-slate-600 sm:text-base">
           Compare indicative 24K, 22K, and 18K gold prices across major Indian cities. Local jeweller prices may vary.

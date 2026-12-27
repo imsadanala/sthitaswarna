@@ -22,10 +22,10 @@ const LiveGoldRates = ({ data, status, error, onRefresh }: LiveGoldRatesProps) =
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
             </span>
-            LIVE MARKET RATES
+            LIVE GOLD PRICES
           </div>
           <h2 id="rates-heading" className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Today&apos;s Gold Price in India
+            Today&apos;s Gold Prices in India
           </h2>
           <p className="mt-1 text-sm text-slate-600 sm:text-base">
             Latest indicative rates sourced from {data?.source ?? 'GoodReturns'}.

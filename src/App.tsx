@@ -53,7 +53,7 @@ const App = () => {
   const closeCityDetail = useCallback(() => setSelectedCity(null), []);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 antialiased">
+    <div className="min-h-screen bg-sandtan/15 text-slate-900 antialiased">
       <Navbar activeSection={activeSection} onNavigate={setActiveSection} />
       <main>
         <Hero onCheckEligibility={() => scrollToSection('calculator')} onViewRates={() => scrollToSection('rates')} />
