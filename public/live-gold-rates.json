@@ -2,24 +2,24 @@
   "rates": [
     {
       "purity": 24,
-      "pricePerGram": 12600,
-      "pricePerTenGram": 126000,
+      "pricePerGram": 12601,
+      "pricePerTenGram": 126010,
       "change": 0,
       "changePercent": 0,
       "purityLabel": "24K (99.9%)"
     },
     {
       "purity": 22,
-      "pricePerGram": 11550,
-      "pricePerTenGram": 115500,
+      "pricePerGram": 11551,
+      "pricePerTenGram": 115510,
       "change": 0,
       "changePercent": 0,
       "purityLabel": "22K (91.6%)"
     },
     {
       "purity": 18,
-      "pricePerGram": 9450,
-      "pricePerTenGram": 94500,
+      "pricePerGram": 9451,
+      "pricePerTenGram": 94510,
       "change": 0,
       "changePercent": 0,
       "purityLabel": "18K (75%)"
@@ -28,7 +28,7 @@
   "source": "GoodReturns",
   "sourceUrl": "https://www.goodreturns.in/gold-rates/",
   "sourceDate": "1 January 2027",
-  "lastUpdated": "2026-12-31T20:07:40.778Z",
-  "fetchedAt": "2026-12-31T20:07:40.778Z",
+  "lastUpdated": "2027-01-01T01:33:37.651Z",
+  "fetchedAt": "2027-01-01T01:33:37.651Z",
   "isFallback": false
 }
